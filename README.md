@@ -1,6 +1,6 @@
 # Delayed Radio
 
-Captures live BBC radio HLS streams on a Raspberry Pi and rebroadcasts them on a 7-hour delay as standard HLS streams. Any device on your network (or the internet, via Cloudflare Tunnel) can tune in with VLC, mpv, or any HLS-capable player.
+Captures live audio HLS streams on a Raspberry Pi and rebroadcasts them on a 7-hour delay as standard HLS streams. Any device on your network (or the internet, via Cloudflare Tunnel) can tune in with VLC, mpv, or any HLS-capable player.
 
 ## Requirements
 
