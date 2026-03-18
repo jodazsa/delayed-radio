@@ -1,0 +1,17 @@
+[Unit]
+Description=Delayed Radio - Stream Capture
+After=network-online.target tmp-streams.mount
+Wants=network-online.target
+Requires=tmp-streams.mount
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/delayed-radio/capture.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=radio-capture
+
+[Install]
+WantedBy=multi-user.target

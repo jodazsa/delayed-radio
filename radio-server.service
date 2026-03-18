@@ -1,0 +1,17 @@
+[Unit]
+Description=Delayed Radio - HLS Server
+After=network-online.target tmp-streams.mount
+Wants=network-online.target
+Requires=tmp-streams.mount
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/delayed-radio/server.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=radio-server
+
+[Install]
+WantedBy=multi-user.target
